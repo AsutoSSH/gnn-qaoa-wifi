@@ -14,10 +14,10 @@ $$
 d_{ij}=\lVert \mathbf r_i-\mathbf r_j\rVert_2.
 $$
 
-The instance is converted into an undirected weighted graph $G=(V,E)$: $V=\{1,\ldots,n\}$ contains every transmitter, while an edge joins each pair within interference radius $R$,
+The instance is converted into an undirected weighted graph $G=(V,E)$: $V=\left\{1,\ldots,n\right\}$ contains every transmitter, while an edge joins each pair within interference radius $R$,
 
 $$
-E=\{(i,j):i<j,\ d_{ij}\le R\}.
+E=\left\{(i,j):i<j,\ d_{ij}\le R\right\}.
 $$
 
 Each edge weight is a symmetric proxy for the interference between its transmitters:
