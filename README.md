@@ -145,7 +145,7 @@ The final/best metric compares complete solver pipelines, not equal computationa
 
 <img src="plots/aggregate_performance.png" alt="Overall best-sampled and expected approximation ratios by solver" width="700">
 
-*Mean approximation ratios across the $N=1000$ test graphs, where $C_i^*$ is the exact optimal cut for graph $i$:*
+<em>Mean approximation ratios across the $N=1000$ test graphs, where $C_i^*$ is the exact optimal cut for graph $i$:</em>
 
 $$
 \overline{\mathrm{AR}}^{\mathrm{best}}_m
