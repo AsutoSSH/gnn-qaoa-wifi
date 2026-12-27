@@ -155,7 +155,7 @@ The final/best metric compares complete solver pipelines, not equal computationa
 =\frac{1}{N}\sum_{i=1}^{N}\frac{\mathbb{E}[C_{i,m}]}{C_i^*}.
 ```
 
-*Here $C_{i,m}^{\mathrm{best}}$ is the returned cut (threshold-rounded for GNN and best-of-100 samples for P0, QAOA, and WS-QAOA). For GNN and P0's independent Bernoulli assignments, with node probabilities $p_{u,m}$:*
+*Here $`C_{i,m}^{\mathrm{best}}`$ is the returned cut (threshold-rounded for GNN and best-of-100 samples for P0, QAOA, and WS-QAOA). For GNN and P0's independent Bernoulli assignments, with node probabilities $`p_{u,m}`$:*
 
 $$
 \mathbb{E}[C_{i,m}]
@@ -163,7 +163,7 @@ $$
 \left(p_{u,m}+p_{v,m}-2p_{u,m}p_{v,m}\right).
 $$
 
-*For QAOA and WS-QAOA, where $|\psi_{i,m}\rangle$ is the optimized state and $Z_u$ is the Pauli-$Z$ operator on node $u$:*
+*For QAOA and WS-QAOA, where $`|\psi_{i,m}\rangle`$ is the optimized state and $`Z_u`$ is the Pauli-$`Z`$ operator on node $`u`$:*
 
 $$
 \mathbb{E}[C_{i,m}]
@@ -218,7 +218,7 @@ Of the 656 graphs with a suboptimal initial GNN solution, WS-QAOA improved 185 (
 
 The paired WS-QAOA minus P0 difference in mean best AR is only +0.0073 percentage points. An approximate 95% paired normal confidence interval is [-0.062, +0.077] percentage points, treating graphs as independent observations. This does not establish a reliable best-cut advantage from the variational quantum layers at the tested configuration.
 
-*A win means WS-QAOA has higher best AR than P0 by more than $10^{-8}$; ties are within that tolerance. The histogram includes every graph (including ties), shows WS-QAOA minus P0 best AR in percentage points on a logarithmic count scale, and marks zero and the mean difference.*
+*A win means WS-QAOA has higher best AR than P0 by more than $`10^{-8}`$; ties are within that tolerance. The histogram includes every graph (including ties), shows WS-QAOA minus P0 best AR in percentage points on a logarithmic count scale, and marks zero and the mean difference.*
 
 ### Expected solution quality and probability clipping
 
@@ -228,9 +228,9 @@ The paired WS-QAOA minus P0 difference in mean best AR is only +0.0073 percentag
 | Clipped P0 expected AR | Mean expected AR after clipping | 96.345% |
 | Optimized WS-QAOA expected AR | Mean expected AR after warm-start optimization | 96.814% |
 | Standard QAOA expected AR | Mean expected AR with a uniform initial state | 77.356% |
-| Regularization loss from clipping | $\overline{\mathrm{AR}}_{\mathrm{GNN}}-\overline{\mathrm{AR}}_{\mathrm{P0}}$ | 0.7112 pp |
-| Expected-AR gain from WS-QAOA | $\overline{\mathrm{AR}}_{\mathrm{WS}}-\overline{\mathrm{AR}}_{\mathrm{P0}}$ | 0.4687 pp |
-| Fraction of clipping loss recovered | $\dfrac{\overline{\mathrm{AR}}_{\mathrm{WS}}-\overline{\mathrm{AR}}_{\mathrm{P0}}}{\overline{\mathrm{AR}}_{\mathrm{GNN}}-\overline{\mathrm{AR}}_{\mathrm{P0}}}$ | 65.9% |
+| Regularization loss from clipping | $`\overline{\mathrm{AR}}_{\mathrm{GNN}}-\overline{\mathrm{AR}}_{\mathrm{P0}}`$ | 0.7112 pp |
+| Expected-AR gain from WS-QAOA | $`\overline{\mathrm{AR}}_{\mathrm{WS}}-\overline{\mathrm{AR}}_{\mathrm{P0}}`$ | 0.4687 pp |
+| Fraction of clipping loss recovered | $`\dfrac{\overline{\mathrm{AR}}_{\mathrm{WS}}-\overline{\mathrm{AR}}_{\mathrm{P0}}}{\overline{\mathrm{AR}}_{\mathrm{GNN}}-\overline{\mathrm{AR}}_{\mathrm{P0}}}`$ | 65.9% |
 
 The table below compares expected AR on each graph; positive mean change means the first method in the comparison is higher. Paired wins, ties, and losses use the same $10^{-8}$ tolerance as the best-AR comparison above.
 
