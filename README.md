@@ -1,5 +1,7 @@
 # Learning-Guided Quantum Optimization for Wireless Channel Assignment
 
+This README describes the problem formulation, implementation methods, benchmark protocol, results, and interpretation. For a map of the repository's source files, notebooks, datasets, and generated artifacts, see [project_structure.md](project_structure.md).
+
 This project investigates whether graph neural network (GNN) warm-starts improve shallow quantum approximate optimization algorithms (QAOA) for interference-aware wireless channel assignment. The project formulates two-channel allocation as weighted Max-Cut and evaluates learned, classical sampling, quantum, and hybrid solvers against exact enumeration.
 
 This study asks whether GNN warm-starting improves shallow QAOA’s expected solution quality over standard QAOA, and whether variational refinement adds value over classical sampling from the same GNN probabilities. These comparisons do not establish quantum advantage.
