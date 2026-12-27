@@ -14,10 +14,10 @@ $$
 d_{ij}=\lVert \mathbf r_i-\mathbf r_j\rVert_2.
 $$
 
-The instance is converted into an undirected weighted graph $G=(V,E)$: $V=\left\{1,\ldots,n\right\}$ contains every transmitter, while an edge joins each pair within interference radius $R$,
+The instance is converted into an undirected weighted graph $G=(V,E)$: $V=\lbrace1,\ldots,n\rbrace$ contains every transmitter, while an edge joins each pair within interference radius $R$,
 
 $$
-E=\left\{(i,j):i<j,\ d_{ij}\le R\right\}.
+E=\lbrace(i,j):i<j,\ d_{ij}\le R\rbrace.
 $$
 
 Each edge weight is a symmetric proxy for the interference between its transmitters:
@@ -28,7 +28,7 @@ $$
 
 Here $\alpha$ is the path-loss exponent and $\epsilon_{\mathrm{env}}$ is additive distance regularization (set to $1$ in the project configuration). The weight increases with transmitter power and decreases with separation.
 
-An assignment $x\in\{0,1\}^n$ gives each transmitter one of two channels. An edge is in the cut when its endpoints use different channels, so the weighted cut value is
+An assignment $x\in\lbrace0,1\rbrace^n$ gives each transmitter one of two channels. An edge is in the cut when its endpoints use different channels, so the weighted cut value is
 
 $$
 C(x)=\sum_{(i,j)\in E}w_{ij}\mathbb{1}[x_i\ne x_j].
