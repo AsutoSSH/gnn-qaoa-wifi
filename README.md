@@ -145,15 +145,15 @@ The final/best metric compares complete solver pipelines, not equal computationa
 
 <img src="plots/aggregate_performance.png" alt="Overall best-sampled and expected approximation ratios by solver" width="700">
 
-<em>Mean approximation ratios across the $N=1000$ test graphs, where $C_i^*$ is the exact optimal cut for graph $i$:</em>
+*Mean approximation ratios across the $`N=1000`$ test graphs, where $`C_i^*`$ is the exact optimal cut for graph $`i`$:*
 
-$$
+```math
 \overline{\mathrm{AR}}^{\mathrm{best}}_m
 =\frac{1}{N}\sum_{i=1}^{N}\frac{C_{i,m}^{\mathrm{best}}}{C_i^*},
 \qquad
 \overline{\mathrm{AR}}^{\mathrm{expected}}_m
 =\frac{1}{N}\sum_{i=1}^{N}\frac{\mathbb{E}[C_{i,m}]}{C_i^*}.
-$$
+```
 
 *Here $C_{i,m}^{\mathrm{best}}$ is the returned cut (threshold-rounded for GNN and best-of-100 samples for P0, QAOA, and WS-QAOA). For GNN and P0's independent Bernoulli assignments, with node probabilities $p_{u,m}$:*
 
